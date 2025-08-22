@@ -20,7 +20,7 @@ Boards can be exported as human-readable `.txt` files in the `out/` directory.
 - **Input/Output**: Every API strictly accepts and returns **JSON strings**.
 - **Constraints Enforced**:
   - Usernames unique, max 64 chars.  
-  - Display names max 128 chars.  
+  - Display names max 64 chars.  
   - Team names unique, max 64 chars; description max 128 chars.  
   - Board names unique per team, max 64 chars.  
   - Task titles unique per board, max 64 chars; description max 128 chars.  
