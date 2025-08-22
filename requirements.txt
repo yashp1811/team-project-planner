@@ -1,4 +1,1 @@
-#Add the project dependencies to this file
-json
-uuid
-datetime
+# No external dependencies required
