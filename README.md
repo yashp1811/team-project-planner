@@ -1,8 +1,7 @@
+# Team Project Planner
 
-# Team Project Planner Tool
-
-## 📌 Overview
-This project implements a **team project planner tool** with APIs for:
+## Overview
+A Python team project planner with JSON-in, JSON-out APIs for:
 - **Users**: create, list, describe, update, get teams
 - **Teams**: create, list, describe, update, add/remove users, list members
 - **Boards & Tasks**: create/close boards, add/update tasks, list boards, export board
@@ -12,7 +11,7 @@ Boards can be exported as human-readable `.txt` files in the `out/` directory.
 
 ---
 
-## 🛠 Design Choices
+## Design Choices
 - **Persistence**: Used **JSON files** for simplicity (`users.json`, `teams.json`, `boards.json`).  
   - Easy to read & debug.  
   - No external dependencies required.
@@ -31,9 +30,9 @@ Boards can be exported as human-readable `.txt` files in the `out/` directory.
 
 ---
 
-## 📂 Folder Structure
+## Folder Structure
 ```
-project/
+team-project-planner/
 ├── __init__.py
 ├── user_base.py
 ├── team_base.py
@@ -51,7 +50,7 @@ project/
 
 ---
 
-## ▶️ Running the Project
+## Running the Project
 
 ### 1. Install Python
 Ensure Python **3.10+** is installed.
@@ -69,7 +68,7 @@ This will:
 
 ---
 
-## 🧪 Example Output
+## Example Output
 
 ```
 === Users Created ===
@@ -114,7 +113,7 @@ Constraint violation: Max 50 users in a team
 
 ---
 
-## 📑 Exported Board Example
+## Exported Board Example
 Example file (`out/board_<id>.txt`):
 
 ```
@@ -138,18 +137,13 @@ Tasks:
 
 ---
 
-## 🧠 Assumptions
+## Assumptions
 - `add_task` requires a `board_id` field (the base class docstring omitted it).  
 - Team admin is not auto-added to the `users` list but is always considered part of the team.  
-- Board/task timestamps default to current time if not provided.  
+- Board/task timestamps default to current time if not provided.
 
 ---
 
-## ✅ Evaluation Criteria
-This project covers:
-- Implementation of all required use cases.  
-- Clean modular code with clear abstractions.  
-- Local persistence using JSON.  
-- Edge cases tested in `main.py`.  
-- Export feature for readability.  
-- README.md that documents design, usage, and assumptions.
+## License
+
+The implementation is available under the [MIT License](LICENSE). The problem statement and the abstract base classes (`*_base.py`) were supplied with the exercise.
